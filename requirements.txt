@@ -1,0 +1,8 @@
+requests
+python-dotenv
+sentence-transformers
+chromadb
+google-genai
+spotipy
+datasets
+scikit-learn
