@@ -1,0 +1,15 @@
+# secrets
+.env
+.cache
+# big / generated
+venv/
+data/
+chroma_db/
+__pycache__/
+*.pyc
+.DS_Store
+# unrelated personal scripts
+complete_asvspoof_efficientnet_experiment.py
+file.py
+main_fixed.py
+rename_recordings.py
